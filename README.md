@@ -18,7 +18,6 @@ Python Lib/
 |-- Datasets/
 |   |-- BostonHousing.csv
 |   |-- breast-cancer.csv
-|   |-- credit_data.csv
 |   |-- data.csv
 |   |-- diabetes.csv
 |   |-- heart.csv
@@ -27,7 +26,6 @@ Python Lib/
 |   |-- iris_data.csv
 |   |-- Placement_Dataset.csv
 |   |-- salary_data.csv
-|   |-- train.csv
 |   `-- README.md
 |-- Matplot_&_SeaBorn.ipynb
 |-- Numpy.ipynb
@@ -101,7 +99,7 @@ Keep the `Datasets/` folder beside the notebooks so these paths continue to work
 | Notebook | Dataset files used |
 | --- | --- |
 | `Matplot_&_SeaBorn.ipynb` | `Datasets/iris.csv` |
-| `Pandas.ipynb` | `Datasets/breast-cancer.csv`, `Datasets/BostonHousing.csv`, `Datasets/diabetes.csv`, `Datasets/credit_data.csv` |
+| `Pandas.ipynb` | `Datasets/breast-cancer.csv`, `Datasets/BostonHousing.csv`, `Datasets/diabetes.csv` |
 | `Numpy.ipynb` | No CSV dataset required |
 | `PythonPrac.ipynb` | No CSV dataset required |
 
@@ -109,4 +107,4 @@ Keep the `Datasets/` folder beside the notebooks so these paths continue to work
 
 - Some notebooks were originally created in Google Colab, but CSV paths have been updated to use the local `Datasets/` folder.
 - Notebook outputs may already be saved inside the files. You can clear outputs and rerun cells if you want fresh results.
-- Large datasets such as `credit_data.csv` and `train.csv` may take longer to load.
+- Large datasets such as `credit_data.csv` and `train.csv` are excluded from the repository. Add them to `Datasets/` manually if you want to run examples that require them.
